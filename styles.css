@@ -749,9 +749,7 @@ p {
 .mobile-nav {
   position: fixed;
   inset: 0;
-  background: rgba(17, 17, 17, 0.96);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
+  background: var(--smoky-black); /* Solid premium dark background to ensure absolute text legibility on all mobile browsers */
   display: flex;
   flex-direction: column;
   align-items: center;
