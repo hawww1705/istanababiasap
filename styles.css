@@ -1611,24 +1611,7 @@ p {
   padding: 20px 0;
 }
 
-/* Central connecting line */
-.process-timeline::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 3px;
-  background: linear-gradient(
-    to bottom,
-    transparent,
-    var(--burnt-orange) 10%,
-    var(--burnt-orange) 90%,
-    transparent
-  );
-  transform: translateX(-50%);
-  border-radius: 2px;
-}
+
 
 .process-step {
   display: flex;
@@ -3950,26 +3933,8 @@ p {
 }
 
 /* ==========================================================
-   26B. CUSTOM ANIMATED TIMELINE LINE & SUCCESS OVERLAY
+   26B. CUSTOM SUCCESS OVERLAY & MODALS
    ========================================================== */
-.timeline-line {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 3px;
-  background: var(--burnt-orange);
-  transform: translateX(-50%);
-  height: 0%;
-  transition: height 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-  z-index: 1;
-}
-
-@media (max-width: 767px) {
-  .timeline-line {
-    left: 28px;
-  }
-}
 
 .form-success-overlay {
   position: fixed;

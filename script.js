@@ -440,10 +440,7 @@ document.addEventListener('DOMContentLoaded', () => {
   ---------------------------------------------------------- */
   (function initTimelineAnimation() {
     const steps = $$('.process-step');
-    const line = $('.timeline-line');
     if (!steps.length) return;
-
-    let activatedCount = 0;
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -455,14 +452,6 @@ document.addEventListener('DOMContentLoaded', () => {
             // Stagger the activation
             setTimeout(() => {
               step.classList.add('active');
-              activatedCount++;
-
-              // Fill the connecting line
-              if (line) {
-                const pct = (activatedCount / steps.length) * 100;
-                line.style.setProperty('--fill', pct + '%');
-                line.style.height = pct + '%';
-              }
             }, index * 200);
 
             observer.unobserve(step);
