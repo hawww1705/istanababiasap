@@ -1611,7 +1611,10 @@ p {
   padding: 20px 0;
 }
 
-
+.timeline-line,
+.process-timeline::before {
+  display: none !important;
+}
 
 .process-step {
   display: flex;
@@ -3254,10 +3257,7 @@ p {
     height: 40px;
   }
 
-  /* Process Timeline */
-  .process-timeline::before {
-    left: 28px;
-  }
+
 
   .process-step,
   .process-step:nth-child(odd),
@@ -3582,10 +3582,7 @@ p {
     min-width: 320px;
   }
 
-  /* Process - stack timeline to left */
-  .process-timeline::before {
-    left: 28px;
-  }
+
 
   .process-step,
   .process-step:nth-child(odd),
