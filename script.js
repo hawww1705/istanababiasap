@@ -713,8 +713,9 @@ document.addEventListener('DOMContentLoaded', () => {
     function goTo(index) {
       currentIndex = ((index % cards.length) + cards.length) % cards.length;
 
-      if (track) {
-        track.style.transform = 'translateX(-' + currentIndex * 100 + '%)';
+      if (track && cards[0]) {
+        const cardWidth = cards[0].offsetWidth;
+        track.style.transform = 'translateX(-' + currentIndex * cardWidth + 'px)';
       }
 
       dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
@@ -761,6 +762,10 @@ document.addEventListener('DOMContentLoaded', () => {
       isPaused = false;
       startAuto();
     }, { passive: true });
+
+    window.addEventListener('resize', debounce(() => {
+      goTo(currentIndex);
+    }, 150));
 
     goTo(0);
     startAuto();
