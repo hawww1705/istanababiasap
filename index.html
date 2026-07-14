@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Istana Babi Asap | Authentic Smoked Pork Restaurant</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Istana Babi Asap serves premium, authentic smoked pork dishes prepared with traditional smoking techniques, fresh ingredients, and bold flavors. Order via WhatsApp today!">
+  <meta name="keywords" content="Babi Asap, Smoked Pork, Pork Restaurant Indonesia, Kuliner Babi Asap, Istana Babi Asap, Smoked Pork Belly, Pork Ribs, BBQ Pork, Restaurant Babi, Authentic Smoked Pork">
+  <meta name="author" content="Istana Babi Asap">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1D1D1D">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:url" content="https://wa.me/6281217091401">
+  <meta property="og:title" content="Istana Babi Asap | Authentic Smoked Pork Restaurant">
+  <meta property="og:description" content="Imagine your favorite pork dish, but with a strong and delectable smoky aroma. Order premium smoked pork by Pre-Order (PO) via WhatsApp.">
+  <meta property="og:image" content="assets/logo.png">
+
+  <!-- Instagram / Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Istana Babi Asap | Authentic Smoked Pork Restaurant">
+  <meta name="twitter:description" content="Imagine your favorite pork dish, but with a strong and delectable smoky aroma. Order premium smoked pork by Pre-Order (PO) via WhatsApp.">
+  <meta name="twitter:image" content="assets/logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- JSON-LD: Restaurant Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Istana Babi Asap",
+    "image": "assets/logo.png",
+    "telephone": "+6281217091401",
+    "url": "https://www.instagram.com/istanababi_asap_01/",
+    "servesCuisine": "Indonesian Smokehouse BBQ / Pork Specialties",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "ID"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "09:00",
+      "closes": "21:00"
+    }
+  }
+  </script>
+
+  <!-- JSON-LD: LocalBusiness Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Istana Babi Asap",
+    "image": "assets/logo.png",
+    "telephone": "+6281217091401",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "ID"
+    },
+    "sameAs": [
+      "https://www.instagram.com/istanababi_asap_01/",
+      "https://wa.me/6281217091401"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD: FAQ Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the motto of Istana Babi Asap?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Imagine your favorite pork dish, but with a strong and delectable smoky aroma 😋"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I order from Istana Babi Asap?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can order via WhatsApp by messaging us at +62 812 1709 1401. All items are prepared by Pre-Order (PO) to ensure freshness."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the signature dishes available?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our signatures include Smoked Pork Belly, Crispy Pork, Smoked Pork Ribs, Complete Rice Sets, Sambal Special, and Hearty Pork Soup."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- 1. LOADING SCREEN                            -->
+  <!-- ============================================ -->
+  <div id="loading-screen" aria-label="Loading screen">
+    <div class="loading-logo">
+      <img src="assets/logo.png" alt="Istana Babi Asap Logo">
+      <p class="loading-logo-text">Istana Babi<span> Asap</span></p>
+    </div>
+    <div class="loading-progress">
+      <div class="loading-progress-bar" id="loading-progress-bar"></div>
+    </div>
+    <div class="loading-smoke" id="loading-smoke">
+      <div class="loading-smoke-wisp"></div>
+      <div class="loading-smoke-wisp"></div>
+      <div class="loading-smoke-wisp"></div>
+      <div class="loading-smoke-wisp"></div>
+      <div class="loading-smoke-wisp"></div>
+    </div>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- 2. SCROLL PROGRESS BAR                       -->
+  <!-- ============================================ -->
+  <div id="scroll-progress" class="scroll-progress" role="progressbar" aria-label="Page scroll progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <!-- ============================================ -->
+  <!-- 3. NAVIGATION                                -->
+  <!-- ============================================ -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="navbar-inner">
+      <a href="#hero" class="navbar-logo" aria-label="Istana Babi Asap - Back to top">
+        <img src="assets/logo.png" alt="Istana Babi Asap Logo">
+        <span class="navbar-logo-text">Istana Babi<span> Asap</span></span>
+      </a>
+
+      <nav class="nav-menu" role="navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#process" class="nav-link">Process</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="https://wa.me/6281217091401" class="nav-cta" target="_blank" rel="noopener noreferrer">Order PO</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Overlay -->
+    <nav class="mobile-nav" id="mobile-nav" role="dialog" aria-label="Mobile navigation menu" aria-hidden="true">
+      <a href="#hero" class="mobile-nav-link">Home</a>
+      <a href="#about" class="mobile-nav-link">About Us</a>
+      <a href="#menu" class="mobile-nav-link">Menu</a>
+      <a href="#process" class="mobile-nav-link">Our Process</a>
+      <a href="#gallery" class="mobile-nav-link">Gallery</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <a href="https://wa.me/6281217091401" class="mobile-nav-link" target="_blank" rel="noopener noreferrer" style="color: var(--burnt-orange);">Order via WhatsApp</a>
+    </nav>
+  </header>
+
+  <main role="main">
+
+    <!-- ============================================ -->
+    <!-- 4. HERO SECTION                             -->
+    <!-- ============================================ -->
+    <section id="hero" class="hero-section" aria-label="Hero section">
+      <div class="hero-bg" style="background-image: url('assets/images/hero-bg.png');" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-smoke" aria-hidden="true">
+        <div class="hero-smoke-layer" style="background-image: url('assets/images/hero-bg.png'); opacity: 0.15; filter: blur(20px);"></div>
+      </div>
+      <div class="hero-fire-glow" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <h1 class="hero-title">The Home of <br><span>Authentic Smoked Pork</span></h1>
+        <p class="hero-subtitle">Imagine your favorite pork dish, but with a strong and delectable smoky aroma 😋</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary" aria-label="Explore our signature menu">Explore Our Menu</a>
+          <a href="https://wa.me/6281217091401" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-label="Order via WhatsApp">Order via WhatsApp</a>
+        </div>
+      </div>
+
+      <a href="#about" class="hero-scroll-indicator" aria-label="Scroll down to learn more">
+        <span>Scroll Down</span>
+        <div class="scroll-line" aria-hidden="true"></div>
+      </a>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 5. ABOUT US                                 -->
+    <!-- ============================================ -->
+    <section id="about" aria-label="About us section">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-image fade-in-left">
+            <img src="assets/images/gallery-ambience.png" alt="Smoked pork showcase at Istana Babi Asap" loading="lazy">
+          </div>
+          <div class="about-text fade-in-right">
+            <h2>About Us</h2>
+            <span class="accent-line" aria-hidden="true"></span>
+            <p>
+              Istana Babi Asap is dedicated to serving authentic smoked pork dishes prepared with premium ingredients, traditional smoking techniques, and bold flavors. Every bite delivers a rich smoky aroma and unforgettable taste.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-features">
+          <article class="about-feature-card fade-in-up data-delay" data-delay="100" aria-label="Authentic Smoked Pork feature">
+            <div class="about-feature-icon" aria-hidden="true">🔥</div>
+            <h4>Authentic Smoked Pork</h4>
+            <p>Traditional slow-smoking methods using premium wood chips for the richest, most authentic smoky flavor in every bite.</p>
+          </article>
+
+          <article class="about-feature-card fade-in-up data-delay" data-delay="200" aria-label="Fresh Ingredients feature">
+            <div class="about-feature-icon" aria-hidden="true">🥬</div>
+            <h4>Fresh Ingredients</h4>
+            <p>We source only the freshest, highest-quality ingredients from trusted local suppliers to ensure premium taste.</p>
+          </article>
+
+          <article class="about-feature-card fade-in-up data-delay" data-delay="300" aria-label="Traditional Smoking Process feature">
+            <div class="about-feature-icon" aria-hidden="true">🌿</div>
+            <h4>Traditional Smoking</h4>
+            <p>Hours of patient smoking with carefully selected woods to achieve the perfect depth of flavor and tenderness.</p>
+          </article>
+
+          <article class="about-feature-card fade-in-up data-delay" data-delay="400" aria-label="Signature Recipes feature">
+            <div class="about-feature-icon" aria-hidden="true">📜</div>
+            <h4>Signature Recipes</h4>
+            <p>Our recipes have been refined over generations, blending tradition with innovation for bold, unforgettable flavors.</p>
+          </article>
+
+          <article class="about-feature-card fade-in-up data-delay" data-delay="500" aria-label="Friendly Service feature">
+            <div class="about-feature-icon" aria-hidden="true">😊</div>
+            <h4>Friendly Service</h4>
+            <p>Our warm and welcoming team is dedicated to making every order a memorable and enjoyable experience.</p>
+          </article>
+
+          <article class="about-feature-card fade-in-up data-delay" data-delay="600" aria-label="Premium Quality feature">
+            <div class="about-feature-icon" aria-hidden="true">⭐</div>
+            <h4>Premium Quality</h4>
+            <p>From sourcing to serving, every step is held to the highest standards of quality and culinary excellence.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 6. SIGNATURE MENU                           -->
+    <!-- ============================================ -->
+    <section id="menu" aria-label="Signature menu section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subheading">Our Specialties</span>
+          <h2 class="section-title" style="color: var(--white);">Signature Menu</h2>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Menu Card 1: Smoked Pork Belly -->
+          <article class="menu-card fade-in-up" aria-label="Smoked Pork Belly menu item">
+            <div class="menu-card-image">
+              <img src="assets/images/smoked-pork-belly.png" alt="Smoked Pork Belly" loading="lazy">
+              <span class="menu-badge chef-pick">Chef's Pick</span>
+              <div class="menu-card-smoke" aria-hidden="true"></div>
+            </div>
+            <div class="menu-card-content">
+              <h4>Smoked Pork Belly</h4>
+              <p class="menu-card-description">Slow-smoked for 8 hours with premium wood chips, delivering a melt-in-your-mouth texture with a perfect smoky bark.</p>
+              <div class="spice-level" aria-label="Spice level 2 out of 5">
+                <span class="spice-level-label">Spice:</span>
+                <span class="spice-dot medium" aria-hidden="true"></span>
+                <span class="spice-dot medium" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+              </div>
+              <div class="menu-card-footer">
+                <div class="menu-price"><span class="price-prefix">PO</span>Rp 85K</div>
+                <a href="https://wa.me/6281217091401?text=Hi%2C%20I%20would%20like%20to%20order%20Smoked%20Pork%20Belly" class="menu-order-btn" target="_blank" rel="noopener noreferrer">Order PO</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Menu Card 2: Crispy Pork -->
+          <article class="menu-card fade-in-up" data-delay="100" aria-label="Crispy Pork menu item">
+            <div class="menu-card-image">
+              <img src="assets/images/crispy-pork.png" alt="Crispy Pork" loading="lazy">
+              <span class="menu-badge chef-pick">Best Seller</span>
+              <div class="menu-card-smoke" aria-hidden="true"></div>
+            </div>
+            <div class="menu-card-content">
+              <h4>Crispy Pork</h4>
+              <p class="menu-card-description">Golden crackling skin with juicy tender meat inside, seasoned with our secret spice blend.</p>
+              <div class="spice-level" aria-label="Spice level 1 out of 5">
+                <span class="spice-level-label">Spice:</span>
+                <span class="spice-dot mild" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+              </div>
+              <div class="menu-card-footer">
+                <div class="menu-price"><span class="price-prefix">PO</span>Rp 80K</div>
+                <a href="https://wa.me/6281217091401?text=Hi%2C%20I%20would%20like%20to%20order%20Crispy%20Pork" class="menu-order-btn" target="_blank" rel="noopener noreferrer">Order PO</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Menu Card 3: Smoked Pork Ribs -->
+          <article class="menu-card fade-in-up" data-delay="200" aria-label="Smoked Pork Ribs menu item">
+            <div class="menu-card-image">
+              <img src="assets/images/smoked-pork-ribs.png" alt="Smoked Pork Ribs" loading="lazy">
+              <span class="menu-badge chef-pick">Signature</span>
+              <div class="menu-card-smoke" aria-hidden="true"></div>
+            </div>
+            <div class="menu-card-content">
+              <h4>Smoked Pork Ribs</h4>
+              <p class="menu-card-description">Fall-off-the-bone tender ribs glazed with our house-made BBQ sauce and hickory smoked.</p>
+              <div class="spice-level" aria-label="Spice level 3 out of 5">
+                <span class="spice-level-label">Spice:</span>
+                <span class="spice-dot medium" aria-hidden="true"></span>
+                <span class="spice-dot medium" aria-hidden="true"></span>
+                <span class="spice-dot medium" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+              </div>
+              <div class="menu-card-footer">
+                <div class="menu-price"><span class="price-prefix">PO</span>Rp 120K</div>
+                <a href="https://wa.me/6281217091401?text=Hi%2C%20I%20would%20like%20to%20order%20Smoked%20Pork%20Ribs" class="menu-order-btn" target="_blank" rel="noopener noreferrer">Order PO</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Menu Card 4: Complete Rice Set -->
+          <article class="menu-card fade-in-up" aria-label="Complete Rice Set menu item">
+            <div class="menu-card-image">
+              <img src="assets/images/rice-set.png" alt="Complete Rice Set" loading="lazy">
+              <div class="menu-card-smoke" aria-hidden="true"></div>
+            </div>
+            <div class="menu-card-content">
+              <h4>Complete Rice Set</h4>
+              <p class="menu-card-description">Steamed jasmine rice served with your choice of smoked pork, sambal, and fresh vegetables.</p>
+              <div class="spice-level" aria-label="Spice level 2 out of 5">
+                <span class="spice-level-label">Spice:</span>
+                <span class="spice-dot medium" aria-hidden="true"></span>
+                <span class="spice-dot medium" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+              </div>
+              <div class="menu-card-footer">
+                <div class="menu-price"><span class="price-prefix">PO</span>Rp 45K</div>
+                <a href="https://wa.me/6281217091401?text=Hi%2C%20I%20would%20like%20to%20order%20Complete%20Rice%20Set" class="menu-order-btn" target="_blank" rel="noopener noreferrer">Order PO</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Menu Card 5: Sambal Special -->
+          <article class="menu-card fade-in-up" data-delay="100" aria-label="Sambal Special menu item">
+            <div class="menu-card-image">
+              <img src="assets/images/sambal-special.png" alt="Sambal Special" loading="lazy">
+              <span class="menu-badge spicy">Fiery Hot</span>
+              <div class="menu-card-smoke" aria-hidden="true"></div>
+            </div>
+            <div class="menu-card-content">
+              <h4>Sambal Special</h4>
+              <p class="menu-card-description">Our fiery house-made sambal crafted from fresh chilies, perfect companion for all our dishes.</p>
+              <div class="spice-level" aria-label="Spice level 5 out of 5">
+                <span class="spice-level-label">Spice:</span>
+                <span class="spice-dot hot" aria-hidden="true"></span>
+                <span class="spice-dot hot" aria-hidden="true"></span>
+                <span class="spice-dot hot" aria-hidden="true"></span>
+                <span class="spice-dot hot" aria-hidden="true"></span>
+                <span class="spice-dot hot" aria-hidden="true"></span>
+              </div>
+              <div class="menu-card-footer">
+                <div class="menu-price"><span class="price-prefix">PO</span>Rp 20K</div>
+                <a href="https://wa.me/6281217091401?text=Hi%2C%20I%20would%20like%20to%20order%20Sambal%20Special" class="menu-order-btn" target="_blank" rel="noopener noreferrer">Order PO</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Menu Card 6: Hearty Pork Soup -->
+          <article class="menu-card fade-in-up" data-delay="200" aria-label="Hearty Pork Soup menu item">
+            <div class="menu-card-image">
+              <img src="assets/images/pork-soup.png" alt="Hearty Pork Soup" loading="lazy">
+              <div class="menu-card-smoke" aria-hidden="true"></div>
+            </div>
+            <div class="menu-card-content">
+              <h4>Hearty Pork Soup</h4>
+              <p class="menu-card-description">Rich and comforting pork bone broth simmered for hours with herbs and tender pork pieces.</p>
+              <div class="spice-level" aria-label="Spice level 1 out of 5">
+                <span class="spice-level-label">Spice:</span>
+                <span class="spice-dot mild" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+                <span class="spice-dot empty" aria-hidden="true"></span>
+              </div>
+              <div class="menu-card-footer">
+                <div class="menu-price"><span class="price-prefix">PO</span>Rp 35K</div>
+                <a href="https://wa.me/6281217091401?text=Hi%2C%20I%20would%20like%20to%20order%20Hearty%20Pork%20Soup" class="menu-order-btn" target="_blank" rel="noopener noreferrer">Order PO</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 7. BEST SELLER                              -->
+    <!-- ============================================ -->
+    <section id="bestseller" aria-label="Best seller dishes section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subheading">Most Loved Dishes</span>
+          <h2 class="section-title" style="color: var(--white);">Best Sellers</h2>
+        </div>
+
+        <div class="bestseller-slider-wrapper">
+          <div class="bestseller-slider" id="bestseller-slider">
+            <!-- Slide 1: Smoked Pork Belly -->
+            <div class="bestseller-slide" id="slide-1">
+              <div class="bestseller-slide-image">
+                <img src="assets/images/smoked-pork-belly.png" alt="Smoked Pork Belly">
+                <span class="bestseller-badge best-seller">🔥 Best Seller</span>
+              </div>
+              <div class="bestseller-slide-content">
+                <h4>Smoked Pork Belly</h4>
+                <p>Our signature slow-smoked pork belly, crafted for 8 hours over premium wood chips. The melt-in-your-mouth texture and perfect smoky bark make this our most loved dish.</p>
+                <div class="bestseller-slide-price">Rp 85,000</div>
+              </div>
+            </div>
+
+            <!-- Slide 2: Crispy Pork -->
+            <div class="bestseller-slide" id="slide-2">
+              <div class="bestseller-slide-image">
+                <img src="assets/images/crispy-pork.png" alt="Crispy Pork">
+                <span class="bestseller-badge customer-fav">⭐ Favorite</span>
+              </div>
+              <div class="bestseller-slide-content">
+                <h4>Crispy Pork</h4>
+                <p>Irresistibly crunchy golden skin wrapped around juicy, tender meat. Our secret spice blend takes this classic to a whole new level of deliciousness.</p>
+                <div class="bestseller-slide-price">Rp 80,000</div>
+              </div>
+            </div>
+
+            <!-- Slide 3: Smoked Pork Ribs -->
+            <div class="bestseller-slide" id="slide-3">
+              <div class="bestseller-slide-image">
+                <img src="assets/images/smoked-pork-ribs.png" alt="Smoked Pork Ribs">
+                <span class="bestseller-badge signature">👨‍🍳 Chef's Spec</span>
+              </div>
+              <div class="bestseller-slide-content">
+                <h4>Smoked Pork Ribs</h4>
+                <p>Fall-off-the-bone perfection glazed with our house-made BBQ sauce and hickory smoked for hours. A true testament to the art of smoking.</p>
+                <div class="bestseller-slide-price">Rp 120,000</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slider Controls -->
+          <div class="bestseller-controls">
+            <button class="bestseller-arrow prev" id="slider-prev" aria-label="Previous slide">❮</button>
+            <div class="bestseller-dots" id="slider-dots" role="tablist" aria-label="Slider navigation dots">
+              <button class="bestseller-dot active" role="tab" aria-selected="true" aria-label="Go to slide 1"></button>
+              <button class="bestseller-dot" role="tab" aria-selected="false" aria-label="Go to slide 2"></button>
+              <button class="bestseller-dot" role="tab" aria-selected="false" aria-label="Go to slide 3"></button>
+            </div>
+            <button class="bestseller-arrow next" id="slider-next" aria-label="Next slide">❯</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 8. OUR SECRET PROCESS                       -->
+    <!-- ============================================ -->
+    <section id="process" aria-label="Our secret smoking process section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subheading">From Selection to Serving</span>
+          <h2 class="section-title">Our Secret Process</h2>
+        </div>
+
+        <div class="process-timeline" id="timeline">
+          <div class="timeline-line" id="timeline-line"></div>
+
+          <!-- Step 1 -->
+          <div class="process-step fade-in-up" id="timeline-step-1">
+            <div class="process-step-content">
+              <h4>Premium Meat Selection</h4>
+              <p>We source only the finest, thickest cuts of premium pork from trusted local suppliers.</p>
+            </div>
+            <div class="process-step-circle">1</div>
+            <div class="process-step-spacer"></div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="process-step fade-in-up" id="timeline-step-2">
+            <div class="process-step-spacer"></div>
+            <div class="process-step-circle">2</div>
+            <div class="process-step-content">
+              <h4>Traditional Seasoning</h4>
+              <p>Generously hand-rubbed with our family secret spice blend to marinate deep into the fibers.</p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="process-step fade-in-up" id="timeline-step-3">
+            <div class="process-step-content">
+              <h4>Slow Smoking Process</h4>
+              <p>Patiently smoked for up to 8 hours over premium wood coals, creating a deep smoky bark.</p>
+            </div>
+            <div class="process-step-circle">3</div>
+            <div class="process-step-spacer"></div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="process-step fade-in-up" id="timeline-step-4">
+            <div class="process-step-spacer"></div>
+            <div class="process-step-circle">4</div>
+            <div class="process-step-content">
+              <h4>Perfect Grilling</h4>
+              <p>A quick high-heat charring to glaze the outer sauces and seal all the tender pork juices.</p>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="process-step fade-in-up" id="timeline-step-5">
+            <div class="process-step-content">
+              <h4>Ready To Serve</h4>
+              <p>Sliced carefully and presented with rich sides and fresh chili sauce, ready for your palate.</p>
+            </div>
+            <div class="process-step-circle">5</div>
+            <div class="process-step-spacer"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 9. WHY CHOOSE US                            -->
+    <!-- ============================================ -->
+    <section id="whychoose" aria-label="Why choose us section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subheading">What Makes Us Special</span>
+          <h2 class="section-title">Why Choose Us</h2>
+        </div>
+
+        <div class="whychoose-grid">
+          <article class="whychoose-card fade-in-up" aria-label="Authentic Smoke Flavor">
+            <div class="whychoose-icon" aria-hidden="true">🔥</div>
+            <h4>Authentic Smoke Flavor</h4>
+            <p>Real wood-smoked flavor achieved through hours of traditional slow-smoking — no shortcuts, no artificial smoke drops.</p>
+          </article>
+
+          <article class="whychoose-card fade-in-up" data-delay="100" aria-label="Fresh Ingredients">
+            <div class="whychoose-icon" aria-hidden="true">🥬</div>
+            <h4>Fresh Ingredients</h4>
+            <p>Every ingredient is sourced fresh daily from trusted local suppliers to guarantee the best quality in every dish.</p>
+          </article>
+
+          <article class="whychoose-card fade-in-up" data-delay="200" aria-label="Signature Recipes">
+            <div class="whychoose-icon" aria-hidden="true">📜</div>
+            <h4>Signature Recipes</h4>
+            <p>Our secret recipes have been perfected over generations, blending heritage techniques with bold flavors.</p>
+          </article>
+
+          <article class="whychoose-card fade-in-up" aria-label="Hygienic Kitchen">
+            <div class="whychoose-icon" aria-hidden="true">✨</div>
+            <h4>Hygienic Kitchen</h4>
+            <p>We maintain the highest standards of cleanliness and hygiene in our kitchen, ensuring safe and delicious food.</p>
+          </article>
+
+          <article class="whychoose-card fade-in-up" data-delay="100" aria-label="Affordable Premium Taste">
+            <div class="whychoose-icon" aria-hidden="true">💰</div>
+            <h4>Affordable Premium Taste</h4>
+            <p>Premium quality smoked pork at prices that won't break the bank — great taste accessible to everyone.</p>
+          </article>
+
+          <article class="whychoose-card fade-in-up" data-delay="200" aria-label="Friendly Service">
+            <div class="whychoose-icon" aria-hidden="true">😊</div>
+            <h4>Friendly Service</h4>
+            <p>Our team is passionate about food and dedicated to giving you the warmest, most welcoming dining experience.</p>
+          </article>
+        </div>
+
+        <!-- Statistics Section -->
+        <div class="stats-section fade-in-up" id="stats-row" aria-label="Our achievements in numbers">
+          <div class="stat-item" id="stat-customers">
+            <div class="stat-number" data-target="10000" data-suffix="+">0</div>
+            <div class="stat-label">Satisfied Customers</div>
+            <span class="stat-accent"></span>
+          </div>
+          <div class="stat-item" id="stat-rating">
+            <div class="stat-number">5.0</div>
+            <div class="stat-label">Customer Rating</div>
+            <span class="stat-accent"></span>
+          </div>
+          <div class="stat-item" id="stat-fresh">
+            <div class="stat-number" data-target="100" data-suffix="%">0</div>
+            <div class="stat-label">Fresh Ingredients</div>
+            <span class="stat-accent"></span>
+          </div>
+          <div class="stat-item" id="stat-experience">
+            <div class="stat-number" data-target="100" data-suffix="%">0</div>
+            <div class="stat-label">Smoky Authenticity</div>
+            <span class="stat-accent"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 10. GALLERY                                  -->
+    <!-- ============================================ -->
+    <section id="gallery" aria-label="Photo gallery section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subheading">A Visual Feast</span>
+          <h2 class="section-title" style="color: var(--white);">Gallery</h2>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="gallery-filters" id="gallery-filters" role="tablist" aria-label="Gallery category filters">
+          <button class="gallery-filter-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="gallery-filter-btn" role="tab" aria-selected="false" data-filter="signature">Signature Dishes</button>
+          <button class="gallery-filter-btn" role="tab" aria-selected="false" data-filter="kitchen">Kitchen</button>
+          <button class="gallery-filter-btn" role="tab" aria-selected="false" data-filter="smoking">Smoking Process</button>
+          <button class="gallery-filter-btn" role="tab" aria-selected="false" data-filter="ambience">Ambience</button>
+        </div>
+
+        <!-- Masonry Grid -->
+        <div class="gallery-masonry" id="gallery-grid">
+          <div class="gallery-item" data-category="signature" aria-label="Smoked Pork Belly">
+            <img src="assets/images/smoked-pork-belly.png" alt="Smoked Pork Belly glistening with sauce" loading="lazy">
+            <div class="gallery-item-overlay">
+              <div class="gallery-icon">+</div>
+              <span class="gallery-caption">Smoked Pork Belly</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="signature" aria-label="Crispy Pork">
+            <img src="assets/images/crispy-pork.png" alt="Crispy pork with crackling skin" loading="lazy">
+            <div class="gallery-item-overlay">
+              <div class="gallery-icon">+</div>
+              <span class="gallery-caption">Crispy Pork</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="signature" aria-label="Smoked Pork Ribs">
+            <img src="assets/images/smoked-pork-ribs.png" alt="Smoked Pork Ribs on grill" loading="lazy">
+            <div class="gallery-item-overlay">
+              <div class="gallery-icon">+</div>
+              <span class="gallery-caption">Smoked Pork Ribs</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="kitchen" aria-label="Kitchen Setup">
+            <img src="assets/images/gallery-kitchen.png" alt="Smoker grills in restaurant kitchen" loading="lazy">
+            <div class="gallery-item-overlay">
+              <div class="gallery-icon">+</div>
+              <span class="gallery-caption">Clean Kitchen</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="smoking" aria-label="Slow Smoking Process">
+            <img src="assets/images/gallery-smoking.png" alt="Meat logs slowly smoking in wood pit" loading="lazy">
+            <div class="gallery-item-overlay">
+              <div class="gallery-icon">+</div>
+              <span class="gallery-caption">Smoking process</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="ambience" aria-label="Ambience Dining">
+            <img src="assets/images/gallery-ambience.png" alt="Cozy smokehouse interior seating" loading="lazy">
+            <div class="gallery-item-overlay">
+              <div class="gallery-icon">+</div>
+              <span class="gallery-caption">Dining Ambience</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="signature" aria-label="Complete Rice Set">
+            <img src="assets/images/rice-set.png" alt="Rice Set served with vegetables and sambal" loading="lazy">
+            <div class="gallery-item-overlay">
+              <div class="gallery-icon">+</div>
+              <span class="gallery-caption">Complete Rice Set</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="signature" aria-label="Sambal Special">
+            <img src="assets/images/sambal-special.png" alt="Fresh red hot sambal chili paste" loading="lazy">
+            <div class="gallery-item-overlay">
+              <div class="gallery-icon">+</div>
+              <span class="gallery-caption">Sambal Special</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="signature" aria-label="Hearty Soup">
+            <img src="assets/images/pork-soup.png" alt="Hot pork bone soup simmered with herbs" loading="lazy">
+            <div class="gallery-item-overlay">
+              <div class="gallery-icon">+</div>
+              <span class="gallery-caption">Hearty Pork Soup</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lightbox Modal -->
+      <div id="lightbox" class="lightbox" role="dialog" aria-label="Image lightbox viewer" aria-hidden="true">
+        <div class="lightbox-overlay" id="lightbox-overlay"></div>
+        <div class="lightbox-content">
+          <img src="" alt="Gallery lightbox image" class="lightbox-image" id="lightbox-image">
+          <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">✕</button>
+          <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">❮</button>
+          <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">❯</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 11. INSTAGRAM SHOWCASE                      -->
+    <!-- ============================================ -->
+    <section id="instagram" aria-label="Instagram showcase section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" style="color: var(--white);">Follow Us on Instagram</h2>
+          <a href="https://www.instagram.com/istanababi_asap_01/" class="instagram-handle" target="_blank" rel="noopener noreferrer" style="color: var(--burnt-orange);">@istanababi_asap_01</a>
+        </div>
+
+        <div class="instagram-grid">
+          <div class="instagram-card">
+            <img src="assets/images/smoked-pork-belly.png" alt="Smoked Pork Belly on Instagram">
+            <div class="instagram-card-overlay">
+              <div class="instagram-card-stats">
+                <span>❤️ 1,240</span>
+                <span>💬 48</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="instagram-card">
+            <img src="assets/images/crispy-pork.png" alt="Crispy Pork on Instagram">
+            <div class="instagram-card-overlay">
+              <div class="instagram-card-stats">
+                <span>❤️ 892</span>
+                <span>💬 32</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="instagram-card">
+            <img src="assets/images/smoked-pork-ribs.png" alt="Smoked Pork Ribs on Instagram">
+            <div class="instagram-card-overlay">
+              <div class="instagram-card-stats">
+                <span>❤️ 1,512</span>
+                <span>💬 64</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="instagram-card">
+            <img src="assets/images/rice-set.png" alt="Rice Set on Instagram">
+            <div class="instagram-card-overlay">
+              <div class="instagram-card-stats">
+                <span>❤️ 712</span>
+                <span>💬 18</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="instagram-follow">
+          <a href="https://www.instagram.com/istanababi_asap_01/" class="instagram-follow-btn" target="_blank" rel="noopener noreferrer">Visit Profile</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 12. CUSTOMER TESTIMONIALS                   -->
+    <!-- ============================================ -->
+    <section id="testimonials" aria-label="Customer testimonials section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subheading">Reviews</span>
+          <h2 class="section-title">What Our Customers Say</h2>
+        </div>
+
+        <div class="testimonial-carousel-wrapper">
+          <div class="testimonial-carousel" id="testimonial-carousel">
+            <!-- Testimonial 1 -->
+            <article class="testimonial-card" aria-label="Review by Budi S.">
+              <div class="testimonial-card-inner">
+                <div class="testimonial-stars">
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                </div>
+                <blockquote class="testimonial-text">
+                  "Absolutely the best smoked pork I've ever tasted! The smoky aroma is incredible and is so tender."
+                </blockquote>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80" alt="Budi S." class="testimonial-photo" loading="lazy">
+                  <div class="testimonial-author-info">
+                    <h5>Budi S.</h5>
+                    <span>Favorite: Smoked Pork Belly</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Testimonial 2 -->
+            <article class="testimonial-card" aria-label="Review by Sarah L.">
+              <div class="testimonial-card-inner">
+                <div class="testimonial-stars">
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                </div>
+                <blockquote class="testimonial-text">
+                  "The crispy pork here is next level. Perfectly crunchy skin outside, juicy tender meat inside!"
+                </blockquote>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80" alt="Sarah L." class="testimonial-photo" loading="lazy">
+                  <div class="testimonial-author-info">
+                    <h5>Sarah L.</h5>
+                    <span>Favorite: Crispy Pork</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Testimonial 3 -->
+            <article class="testimonial-card" aria-label="Review by Michael T.">
+              <div class="testimonial-card-inner">
+                <div class="testimonial-stars">
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                </div>
+                <blockquote class="testimonial-text">
+                  "Their smoked pork ribs are fall-off-the-bone perfection. I keep pre-ordering every single week!"
+                </blockquote>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&h=150&q=80" alt="Michael T." class="testimonial-photo" loading="lazy">
+                  <div class="testimonial-author-info">
+                    <h5>Michael T.</h5>
+                    <span>Favorite: Smoked Pork Ribs</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Testimonial 4 -->
+            <article class="testimonial-card" aria-label="Review by Dewi A.">
+              <div class="testimonial-card-inner">
+                <div class="testimonial-stars">
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                  <span class="testimonial-star">★</span>
+                </div>
+                <blockquote class="testimonial-text">
+                  "Amazing food and extremely quick response on WhatsApp. The Sambal Special is out of this world!"
+                </blockquote>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&h=150&q=80" alt="Dewi A." class="testimonial-photo" loading="lazy">
+                  <div class="testimonial-author-info">
+                    <h5>Dewi A.</h5>
+                    <span>Favorite: Rice Set + Sambal</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Testimonial Navigation Dots -->
+          <div class="testimonial-dots" id="testimonial-dots" role="tablist" aria-label="Testimonial navigation dots">
+            <button class="testimonial-dot active" role="tab" aria-selected="true" aria-label="Go to testimonial 1"></button>
+            <button class="testimonial-dot" role="tab" aria-selected="false" aria-label="Go to testimonial 2"></button>
+            <button class="testimonial-dot" role="tab" aria-selected="false" aria-label="Go to testimonial 3"></button>
+            <button class="testimonial-dot" role="tab" aria-selected="false" aria-label="Go to testimonial 4"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 13. CALL TO ACTION                          -->
+    <!-- ============================================ -->
+    <section id="cta" class="cta-section" aria-label="Call to action section">
+      <div class="cta-content">
+        <h2>Ready To Taste the Ultimate Smoked Pork Experience?</h2>
+        <p>Order today and enjoy our signature smoky flavors. Prepared fresh for every pre-order.</p>
+        <div class="cta-buttons">
+          <a href="https://wa.me/6281217091401" class="btn btn-white" target="_blank" rel="noopener noreferrer">Order via WhatsApp</a>
+          <a href="https://www.instagram.com/istanababi_asap_01/" class="btn btn-outline-white" target="_blank" rel="noopener noreferrer">View Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 14. CONTACT SECTION                         -->
+    <!-- ============================================ -->
+    <section id="contact" aria-label="Contact section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subheading">Reach Out</span>
+          <h2 class="section-title" style="color: var(--white);">Get In Touch</h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Contact Info -->
+          <div class="contact-info">
+            <h3>Ordering Details</h3>
+            <p>We cook by Pre-Order (PO) to guarantee that you receive your smoked pork fresh out of the smoker. Shoot us a message or fill out this form to reserve your slot!</p>
+            
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">💬</div>
+              <div class="contact-detail-text">
+                <h5>WhatsApp Orders</h5>
+                <p><a href="https://wa.me/6281217091401" target="_blank" rel="noopener noreferrer" style="color: var(--burnt-orange);">0812-1709-1401</a></p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">📸</div>
+              <div class="contact-detail-text">
+                <h5>Instagram DM</h5>
+                <p><a href="https://www.instagram.com/istanababi_asap_01/" target="_blank" rel="noopener noreferrer" style="color: var(--burnt-orange);">@istanababi_asap_01</a></p>
+              </div>
+            </div>
+
+            <div class="contact-social">
+              <a href="https://wa.me/6281217091401" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">💬</a>
+              <a href="https://www.instagram.com/istanababi_asap_01/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📸</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Contact Form -->
+          <form class="contact-form" id="contact-form" aria-label="Contact form">
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Your full name" required aria-required="true" autocomplete="name">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-phone">Phone Number</label>
+              <input type="tel" id="contact-phone" name="phone" placeholder="Your phone number" required aria-required="true" autocomplete="tel">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-menu-select">Favorite Menu</label>
+              <select id="contact-menu-select" name="favorite_menu" required aria-required="true">
+                <option value="" disabled selected>Select your favorite menu</option>
+                <option value="smoked-pork-belly">Smoked Pork Belly</option>
+                <option value="crispy-pork">Crispy Pork</option>
+                <option value="smoked-pork-ribs">Smoked Pork Ribs</option>
+                <option value="rice-set">Rice Set</option>
+                <option value="sambal-special">Sambal Special</option>
+                <option value="pork-soup">Pork Soup</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Tell us what you'd like to order..." required aria-required="true"></textarea>
+            </div>
+
+            <button type="submit" class="contact-submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================ -->
+  <!-- 15. FOOTER                                   -->
+  <!-- ============================================ -->
+  <footer id="footer" role="contentinfo" aria-label="Site footer">
+    <canvas id="constellation-canvas" class="constellation-canvas" aria-hidden="true"></canvas>
+    
+    <!-- Twinkling Stars Background -->
+    <div class="footer-star" aria-hidden="true"></div>
+    <div class="footer-star" aria-hidden="true"></div>
+    <div class="footer-star" aria-hidden="true"></div>
+    <div class="footer-star" aria-hidden="true"></div>
+    <div class="footer-star" aria-hidden="true"></div>
+    <div class="footer-star" aria-hidden="true"></div>
+    <div class="footer-star" aria-hidden="true"></div>
+    <div class="footer-star" aria-hidden="true"></div>
+
+    <div class="footer-content">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="footer-brand-logo">
+            <img src="assets/logo.png" alt="Istana Babi Asap Logo">
+            <span class="footer-brand-name">Istana Babi<span> Asap</span></span>
+          </div>
+          <p>Imagine your favorite pork dish, but with a strong and delectable smoky aroma 😋</p>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact/Social -->
+        <div class="footer-col">
+          <h5>Connect</h5>
+          <div class="footer-social">
+            <a href="https://wa.me/6281217091401" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WA</a>
+            <a href="https://www.instagram.com/istanababi_asap_01/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Istana Babi Asap. All rights reserved.</p>
+        
+        <!-- Premium Hidden Developer Signature -->
+        <div class="footer-dev" id="footer-dev">
+          Crafted with precision by BenchCode Dev
+          <div class="easter-egg">Designed &amp; Engineered by BenchCode Dev</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================ -->
+  <!-- 16. FLOATING WHATSAPP WIDGET                 -->
+  <!-- ============================================ -->
+  <div class="whatsapp-widget" id="whatsapp-widget" aria-label="WhatsApp chat assistant">
+    <button class="whatsapp-toggle" id="wa-toggle" aria-label="Open WhatsApp chat" aria-expanded="false" aria-controls="wa-chat-card">
+      💬
+    </button>
+
+    <div class="whatsapp-chat" id="wa-chat-card" aria-hidden="true">
+      <div class="whatsapp-chat-header">
+        <img src="assets/logo.png" alt="Istana Babi Asap logo" class="whatsapp-agent-photo">
+        <div class="whatsapp-agent-info">
+          <h5>Istana Babi Asap Assistant</h5>
+          <span><span class="online-dot"></span>Online</span>
+        </div>
+        <button class="whatsapp-chat-close" id="wa-chat-close" aria-label="Close WhatsApp chat">✕</button>
+      </div>
+      <div class="whatsapp-chat-body">
+        <div class="whatsapp-message">
+          <p>Hello 👋<br>Welcome to Istana Babi Asap!<br>Ready to enjoy authentic smoked pork with an irresistible smoky aroma?<br>We're here to help you with menu recommendations, orders, and reservations.</p>
+          <div class="whatsapp-message-time">Just now</div>
+        </div>
+      </div>
+      <div class="whatsapp-chat-cta">
+        <a href="https://wa.me/6281217091401" class="whatsapp-cta-btn" target="_blank" rel="noopener noreferrer">Order via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- 17. SCROLL TO TOP BUTTON                    -->
+  <!-- ============================================ -->
+  <button class="scroll-top" id="scroll-top-btn" aria-label="Scroll back to top">▲</button>
+
+  <!-- ============================================ -->
+  <!-- 18. EMBER PARTICLES CANVAS                  -->
+  <!-- ============================================ -->
+  <canvas id="ember-canvas" aria-hidden="true"></canvas>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

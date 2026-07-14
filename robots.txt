@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Istana Babi Asap - Authentic Smoked Pork Restaurant
+# Website: Istana Babi Asap
+# Instagram: https://www.instagram.com/istanababi_asap_01/
+# WhatsApp: https://wa.me/6281217091401
